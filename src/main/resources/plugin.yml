@@ -1,0 +1,8 @@
+name: AstralDemorgan
+version: '0.1'
+main: ru.paingocry.demorgan.Main
+api-version: '1.20'
+authors: [ paingocry ]
+commands:
+  ajail:
+  aunjail:

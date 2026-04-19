@@ -1,0 +1,23 @@
+database:
+  host: "localhost"
+  port: 3306
+  name: "astralrp"
+  user: "root"
+  password: "password"
+
+jail:
+  world: world
+  x: 0
+  y: 100
+  z: 0
+  yaw: 0
+  pitch: 0
+
+afterjail:
+  world: world
+  x: 0
+  y: 100
+  z: 0
+  yaw: 0
+  pitch: 0
+
